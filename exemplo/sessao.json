@@ -1,0 +1,20 @@
+{"participante": "Faroleira fictícia nº 964", "tentativas": [
+  {"tipo": "atencao", "condicao": "congruente", "correta": true, "tempo_ms": 480},
+  {"tipo": "atencao", "condicao": "congruente", "correta": true, "tempo_ms": 512},
+  {"tipo": "atencao", "condicao": "congruente", "correta": true, "tempo_ms": 495},
+  {"tipo": "atencao", "condicao": "congruente", "correta": true, "tempo_ms": 530},
+  {"tipo": "atencao", "condicao": "congruente", "correta": true, "tempo_ms": 505},
+  {"tipo": "atencao", "condicao": "congruente", "correta": false, "tempo_ms": 610},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": true, "tempo_ms": 640},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": true, "tempo_ms": 688},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": false, "tempo_ms": 720},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": true, "tempo_ms": 660},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": true, "tempo_ms": 705},
+  {"tipo": "atencao", "condicao": "incongruente", "correta": false, "tempo_ms": 760},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": true, "tempo_ms": 900, "tamanho": 3},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": true, "tempo_ms": 1100, "tamanho": 4},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": true, "tempo_ms": 1350, "tamanho": 5},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": true, "tempo_ms": 1600, "tamanho": 6},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": false, "tempo_ms": 1750, "tamanho": 6},
+  {"tipo": "memoria", "condicao": "sequencia", "correta": false, "tempo_ms": 1900, "tamanho": 7}
+]}
