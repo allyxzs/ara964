@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540">
+<rect width="920" height="540" fill="#101c2c"/>
+<path d="M190 60 C270 82 302 156 288 228 L300 330 L190 330 L184 262 C128 248 96 204 104 148 C110 100 142 70 190 60 Z" fill="#1d2f47"/>
+<polygon points="178,150 430,96 430,204" fill="#f2c14e" opacity="0.20"/>
+<polygon points="178,150 40,116 40,184" fill="#f2c14e" opacity="0.13"/>
+<path d="M160 236 L170 162 L188 162 L198 236 Z" fill="#e8e2d2"/>
+<rect x="162" y="192" width="34" height="14" fill="#b03a3a"/>
+<rect x="166" y="140" width="26" height="22" fill="#f2c14e"/>
+<path d="M162 140 L179 122 L196 140 Z" fill="#b03a3a"/>
+<text x="460" y="56" font-family="Georgia,serif" font-size="25" fill="#e9dcc0" text-anchor="middle">Atenção e memória de brinquedo (sessão fictícia)</text>
+<text x="460" y="82" font-family="Georgia,serif" font-style="italic" font-size="14" fill="#a9b8cc" text-anchor="middle">acurácia geral 0.722 (13/18) · interferência 169 ms · amplitude 6 itens</text>
+<text x="360" y="150" font-family="Georgia,serif" font-size="16" fill="#e9dcc0">atencao/congruente</text>
+<rect x="360" y="160" width="430" height="20" rx="4" fill="#24344d"/>
+<rect x="360" y="160" width="358.3" height="20" rx="4" fill="#7fb069"/>
+<text x="802" y="175" font-family="monospace" font-size="13" fill="#e9dcc0">acurácia 0.833</text>
+<rect x="360" y="192" width="430" height="14" rx="4" fill="#24344d"/>
+<rect x="360" y="192" width="108.6" height="14" rx="4" fill="#a9b8cc"/>
+<text x="802" y="204" font-family="monospace" font-size="13" fill="#a9b8cc">mediana 505 ms</text>
+<text x="360" y="262" font-family="Georgia,serif" font-size="16" fill="#e9dcc0">atencao/incongruente</text>
+<rect x="360" y="272" width="430" height="20" rx="4" fill="#24344d"/>
+<rect x="360" y="272" width="286.7" height="20" rx="4" fill="#e08a2e"/>
+<text x="802" y="287" font-family="monospace" font-size="13" fill="#e9dcc0">acurácia 0.667</text>
+<rect x="360" y="304" width="430" height="14" rx="4" fill="#24344d"/>
+<rect x="360" y="304" width="144.9" height="14" rx="4" fill="#a9b8cc"/>
+<text x="802" y="316" font-family="monospace" font-size="13" fill="#a9b8cc">mediana 674 ms</text>
+<text x="360" y="374" font-family="Georgia,serif" font-size="16" fill="#e9dcc0">memoria/sequencia</text>
+<rect x="360" y="384" width="430" height="20" rx="4" fill="#24344d"/>
+<rect x="360" y="384" width="286.7" height="20" rx="4" fill="#5b8e7d"/>
+<text x="802" y="399" font-family="monospace" font-size="13" fill="#e9dcc0">acurácia 0.667</text>
+<rect x="360" y="416" width="430" height="14" rx="4" fill="#24344d"/>
+<rect x="360" y="416" width="263.4" height="14" rx="4" fill="#a9b8cc"/>
+<text x="802" y="428" font-family="monospace" font-size="13" fill="#a9b8cc">mediana 1225 ms</text>
+<text x="460" y="512" font-family="monospace" font-size="11" fill="#7d90ab" text-anchor="middle">laboratório conceitual rotulado · não mede consciência · 127.0.0.1:9640</text>
+</svg>
